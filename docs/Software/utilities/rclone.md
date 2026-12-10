@@ -192,10 +192,6 @@ Select your cloud storage provider below. The setup is similar for both: log in 
 
 You've now set up Rclone to connect to your cloud storage from Wulver. This setup allows you to manage your cloud files using command-line tools, making it ideal for backups, automated scripts, and managing files on servers without a GUI.
 
-## Related Applications
-
-* 
-
 ## User Contributed Information
 
 !!! info "Please help us improve this page"
